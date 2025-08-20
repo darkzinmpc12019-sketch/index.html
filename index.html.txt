@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doces Delícia</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff8f0;
+      color: #333;
+    }
+
+    header {
+      background: #ff66a3;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    nav {
+      background: #ff3385;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 30px;
+      text-align: center;
+    }
+
+    .produtos {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+      width: 220px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+    }
+
+    footer {
+      background: #ff66a3;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍬 Doces Delícia 🍬</h1>
+    <p>Brigadeiros e beijinhos feitos com amor!</p>
+  </header>
+
+  <nav>
+    <a href="#produtos">Produtos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section id="produtos">
+    <h2>Nossos Doces Gourmet</h2>
+    <div class="produtos">
+      <div class="card">
+        <img src="https://i.imgur.com/tHwUPrV.jpg" alt="Brigadeiro Gourmet">
+        <h3>Brigadeiro Gourmet</h3>
+        <p>Feito com chocolate belga e granulado premium.</p>
+        <p><strong>R$ 3,50/un</strong></p>
+      </div>
+      <div class="card">
+        <img src="https://i.imgur.com/Ro2q2p2.jpg" alt="Beijinho Gourmet">
+        <h3>Beijinho Gourmet</h3>
+        <p>Docinho de coco com leite condensado cremoso e cravo.</p>
+        <p><strong>R$ 3,50/un</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>📞 Contato</h2>
+    <p>Peça pelo WhatsApp: <strong>(11) 98765-4321</strong></p>
+    <p>Email: <strong>contato@docesdelicia.com</strong></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Doces Delícia - Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
